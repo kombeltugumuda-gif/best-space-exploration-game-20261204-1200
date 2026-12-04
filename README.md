@@ -56,6 +56,6 @@ the ship home to Harbour Light before the supplies run out.
   dock + market refuel, scan charts KETHRA, restart; zero page errors,
   zero requests outside localhost).
 - Autopilot plays the whole game: the staged `finish` shot is a **real win**
-  (9/9 worlds, 12 discoveries) — the game is winnable.
+  (9/9 worlds, 12 discoveries, 1,750 cr in 1:19) — the game is winnable.
 - Hand-in: `MAKEFUN_OUTPUT_DIR=out node main.ts` → exit 0,
-  dossier.json under the 1.5 MiB cap; two runs byte-identical.
+  dossier.json 356,167 bytes (< 1.5 MiB cap); two runs byte-identical.
